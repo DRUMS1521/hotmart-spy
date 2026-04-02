@@ -1,0 +1,13 @@
+[general]
+email = ""
+
+[logger]
+level = "error"
+
+[client]
+showErrorDetails = false
+
+[server]
+port = 8501
+headless = true
+runOnSave = true
